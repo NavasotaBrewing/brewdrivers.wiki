@@ -66,27 +66,22 @@ Configure it first, see above.
 $ brewdrivers omega
 Entering Omega CLI
 
-# Get the process value
+Get the process value
 > pv
-143.2
 
-# Gets the setpoint value
+Gets the setpoint value
 > sv
-172.0
 
-# Sets the setpoint value
+Sets the setpoint value
 > set_sv 189.9
 
-# Run the PID
+Run the PID
 > run
-running...
 
-# Stop the PID
+Stop the PID
 > stop
-stopped.
 
-# Check if the PID is running
+Check if the PID is running
 > is_running
-false
 ```
 
