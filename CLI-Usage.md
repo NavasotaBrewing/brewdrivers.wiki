@@ -48,11 +48,20 @@ Configure it first, see above.
 ```
 $ brewdrivers relay
 Entering Relay CLI
-> 
+
+Get the relay state. You can provide as many relay numbers as you can
+> get_relay [relay_nums]
+
+Set a relay. Relay number, then state. 1 for on, 0 for off.
+> set_relay 4 0
+
+Set the controller address. Should be a number 0-255
+> set_cn [new_addr]
 ```
 
 
 ## Omega CLI
+Configure it first, see above.
 ```
 $ brewdrivers omega
 Entering Omega CLI
