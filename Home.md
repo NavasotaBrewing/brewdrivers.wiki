@@ -1,1 +1,1 @@
-Welcome to the brewdrivers wiki!
+Nothing here yet, see the [CLI usage page](cli_usage)
