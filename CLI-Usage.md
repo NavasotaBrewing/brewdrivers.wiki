@@ -53,7 +53,7 @@ Get the relay state. You can provide as many relay numbers as you can
 > get_relay [relay_nums]
 
 Set a relay. Relay number, then state. 1 for on, 0 for off.
-> set_relay 4 0
+> set_relay [relay_num] [state]
 
 Set the controller address. Should be a number 0-255
 > set_cn [new_addr]
@@ -72,10 +72,10 @@ Get the process value
 Gets the setpoint value
 > sv
 
-Sets the setpoint value
-> set_sv 189.9
+Sets the setpoint value. Should be a number 0.1-752
+> set_sv [new_setpoint]
 
-Run the PID
+Run the PID. Be careful with this.
 > run
 
 Stop the PID
