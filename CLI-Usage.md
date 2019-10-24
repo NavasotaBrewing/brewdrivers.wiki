@@ -1,4 +1,4 @@
-## Installation
+# Installation
 Find the latest release on the [repository releases page](https://github.com/NavasotaBrewing/brewdrivers/releases). You can just download the `brewdrivers` executable, or clone the source code and compile it yourself. Keep in mind that each executable runs on a different platform ie. there's a raspberry pi version, a mac version, a windows version, etc...
 
 If an executable doesn't exist for your platform, clone the source code and run `cargo build --release` in the root directory. You'll need [`cargo`](https://doc.rust-lang.org/cargo/getting-started/installation.html) installed. This will create `./target/release/brewdrivers` which you can execute or copy to a directory in your path. 
@@ -9,7 +9,7 @@ Install it first, go back and read the [installation section](#installation).
 
 *Note:* Remember you can type `help` at any time for a list of commands.
 
-### Configuring
+# Configuring
 You need to set the configuration to use the right address, port, and baudrate. This applies to both relay board and Omegas. The configuration for these are both the same.
 
 See the current configuration. These are the defaults.
