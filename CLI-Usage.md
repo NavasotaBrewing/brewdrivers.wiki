@@ -41,19 +41,45 @@ Now using baudrate [new_baud]
 
 Keep in mind that this does **not** change the settings of the device, it only changes the model the CLI uses. If the settings of the CLI don't match the actual settings of the controller, it won't work.
 
-If you want to edit the controller address of a device, the relay CLI provides a way to do that (`set_cn`), and you can change the address of an Omega physically on the Omega itself. 
+If you want to edit the controller address of a device, the relay CLI provides a way to do that (`set_cn`) for relay boards, and you can change the address of an Omega physically on the Omega itself. 
 
 ## Omega CLI
-
+Configure it first, see above.
 ```
 $ brewdrivers omega
 Entering Omega CLI
-
+> 
 ```
 
 
 ## Relay CLI
 ```
 $ brewdrivers relay
->
+# Get the process value
+> pv
+143.2
+
+# Gets the setpoint value
+> sv
+172.0
+
+# Sets the setpoint value
+> set_sv 189.9
+
+# Run the PID
+> run
+running...
+
+# Stop the PID
+> stop
+stopped.
+
+# Check if the PID is running
+> is_running
+false
 ```
+
+
+
+
+
