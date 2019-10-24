@@ -7,12 +7,48 @@ If an executable doesn't exist for your platform, clone the source code and run 
 # Usage
 Install it first, go back and read the [installation section](#installation).
 
-There are currently two CLIs. One for an Omega CN7500, and one for an STRxxx relay board.
+*Note:* Remember you can type `help` at any time for a list of commands.
+
+### Configuring
+You need to set the configuration to use the right address, port, and baudrate. This applies to both relay board and Omegas. The configuration for these are both the same.
+
+See the current configuration. These are the defaults.
+```
+> config
+-- Controller Config --
+Port:      /dev/ttyAMA0
+Address:   22
+Baudrate:  19200
+```
+
+Change the port. Should be a string.
+```
+> with_port [new_port]
+Now using port [new_port]
+```
+
+Change the address. Should be a number 0-255.
+```
+> with_addr [new_addr]
+Now using address [new_addr]
+```
+
+Change the baudrate. Should be a number.
+```
+> with_baud [new_baud]
+Now using baudrate [new_baud]
+```
+
+Keep in mind that this does **not** change the settings of the device, it only changes the model the CLI uses. If the settings of the CLI don't match the actual settings of the controller, it won't work.
+
+If you want to edit the controller address of a device, the relay CLI provides a way to do that (`set_cn`), and you can change the address of an Omega physically on the Omega itself. 
 
 ## Omega CLI
+
 ```
 $ brewdrivers omega
->
+Entering Omega CLI
+
 ```
 
 
