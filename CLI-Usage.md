@@ -21,19 +21,19 @@ Address:   22
 Baudrate:  19200
 ```
 
-Change the port. Should be a string.
+**Change the port**. Should be a string.
 ```
 > with_port [new_port]
 Now using port [new_port]
 ```
 
-Change the address. Should be a number 0-255.
+**Change the address**. Should be a number 0-255.
 ```
 > with_addr [new_addr]
 Now using address [new_addr]
 ```
 
-Change the baudrate. Should be a number.
+**Change the baudrate**. Should be a number.
 ```
 > with_baud [new_baud]
 Now using baudrate [new_baud]
@@ -43,18 +43,20 @@ Keep in mind that this does **not** change the settings of the device, it only c
 
 If you want to edit the controller address of a device, the relay CLI provides a way to do that (`set_cn`) for relay boards, and you can change the address of an Omega physically on the Omega itself. 
 
-## Omega CLI
+## Relay CLI
 Configure it first, see above.
 ```
-$ brewdrivers omega
-Entering Omega CLI
+$ brewdrivers relay
+Entering Relay CLI
 > 
 ```
 
 
-## Relay CLI
+## Omega CLI
 ```
-$ brewdrivers relay
+$ brewdrivers omega
+Entering Omega CLI
+
 # Get the process value
 > pv
 143.2
